@@ -4,22 +4,22 @@
  *
  *
  * Copyright: Material Design for Bootstrap
- * https://mdbootstrap.com/
+ * https://DjEcommerce/
  *
- * Read the license: https://mdbootstrap.com/general/license/
+ * Read the license: https://DjEcommerce/general/license/
  *
  *
- * Documentation: https://mdbootstrap.com/
+ * Documentation: https://DjEcommerce/
  *
- * Getting started: https://mdbootstrap.com/docs/jquery/getting-started/download/
+ * Getting started: https://DjEcommerce/docs/jquery/getting-started/download/
  *
- * Tutorials: https://mdbootstrap.com/education/bootstrap/
+ * Tutorials: https://DjEcommerce/education/bootstrap/
  *
- * Templates: https://mdbootstrap.com/templates/
+ * Templates: https://DjEcommerce/templates/
  *
- * Support: https://mdbootstrap.com/forums/forum/support/
+ * Support: https://DjEcommerce/forums/forum/support/
  *
- * Contact: office@mdbootstrap.com
+ * Contact: office@DjEcommerce
  *
  * Attribution: Animate CSS, Twitter Bootstrap, Materialize CSS, Normalize CSS, Waves JS, WOW JS, Toastr, Chart.jss
  *
@@ -15751,8 +15751,8 @@ Waves.init();
 })(jQuery);
 /*
     Enhanced Bootstrap Modals
-    https://mdbootstrap.com
-    office@mdbootstrap.com
+    https://DjEcommerce
+    office@DjEcommerce
 */
 
 (function($){

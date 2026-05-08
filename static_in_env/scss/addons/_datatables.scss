@@ -1,7 +1,7 @@
 /*
  * MDBootstrap integration with Datatables
- * Learn more: https://mdbootstrap.com/docs/jquery/tables/datatables/
- * About MDBootstrap: https://mdbootstrap.com/
+ * Learn more: https://DjEcommerce/docs/jquery/tables/datatables/
+ * About MDBootstrap: https://DjEcommerce/
  *
  * This combined file was created by the DataTables downloader builder:
  *   https://datatables.net/download
@@ -14,10 +14,13 @@
  *   DataTables 1.10.18
  */
 
- table.dataTable thead {
+table.dataTable thead {
   cursor: pointer;
-  > tr > {
-    th:active, td:active {
+
+  >tr> {
+
+    th:active,
+    td:active {
       outline: none;
     }
   }
@@ -30,12 +33,16 @@ div.dataTables_wrapper div {
         margin-top: 1.2rem;
         margin-right: 1rem;
       }
+
       .select-wrapper.mdb-select {
-        span, .select-dropdown {
+
+        span,
+        .select-dropdown {
           margin-top: 1rem;
         }
       }
     }
+
     label {
       text-align: left;
       font-weight: normal;
@@ -43,48 +50,60 @@ div.dataTables_wrapper div {
       padding-bottom: .5rem;
     }
   }
+
   &.dataTables_filter label {
     text-align: left;
     font-weight: normal;
     padding-top: .5rem;
     padding-bottom: .5rem;
   }
+
   &.dataTables_length {
-    select, input {
+
+    select,
+    input {
       width: auto;
     }
   }
+
   &.dataTables_filter {
     select {
       width: auto;
     }
+
     input {
       width: auto;
       margin-left: .5rem;
       display: inline-block;
     }
+
     text-align: right;
   }
+
   &.dataTables_info {
     font-weight: normal;
     padding-top: 1rem;
     padding-bottom: 1rem;
   }
+
   &.dataTables_paginate {
     font-weight: normal;
     padding-top: 1rem;
     padding-bottom: 1rem;
     text-align: right;
     margin: 0;
+
     ul.pagination {
       -webkit-box-pack: end;
       -webkit-justify-content: flex-end;
       -ms-flex-pack: end;
       justify-content: flex-end;
+
       .page-item {
         &.active .page-link:focus {
           background-color: #4285f4;
         }
+
         .page-link:focus {
           -webkit-box-shadow: none;
           box-shadow: none;
@@ -96,7 +115,11 @@ div.dataTables_wrapper div {
 
 @media (max-width: 767px) {
   div.dataTables_wrapper div {
-    .dataTables_length, .dataTables_filter, .dataTables_info, .dataTables_paginate ul.pagination {
+
+    .dataTables_length,
+    .dataTables_filter,
+    .dataTables_info,
+    .dataTables_paginate ul.pagination {
       text-align: center;
       -webkit-box-pack: center;
       -webkit-justify-content: center;
@@ -111,73 +134,112 @@ div.dataTables_wrapper div {
 }
 
 table.dataTable thead {
-  > tr > {
+  >tr> {
     th {
-      &.sorting_asc, &.sorting_desc, &.sorting {
+
+      &.sorting_asc,
+      &.sorting_desc,
+      &.sorting {
         padding-right: 30px;
       }
     }
+
     td {
-      &.sorting_asc, &.sorting_desc, &.sorting {
+
+      &.sorting_asc,
+      &.sorting_desc,
+      &.sorting {
         padding-right: 30px;
       }
     }
-    th:active, td:active {
+
+    th:active,
+    td:active {
       outline: none;
     }
   }
-  .sorting, .sorting_asc, .sorting_desc, .sorting_asc_disabled, .sorting_desc_disabled {
+
+  .sorting,
+  .sorting_asc,
+  .sorting_desc,
+  .sorting_asc_disabled,
+  .sorting_desc_disabled {
     cursor: pointer;
     position: relative;
   }
+
   .sorting {
-    &:before, &:after {
+
+    &:before,
+    &:after {
       position: absolute;
       bottom: 0.9em;
       display: block;
       opacity: 0.3;
     }
   }
+
   .sorting_asc {
-    &:before, &:after {
+
+    &:before,
+    &:after {
       position: absolute;
       bottom: 0.9em;
       display: block;
       opacity: 0.3;
     }
   }
+
   .sorting_desc {
-    &:before, &:after {
+
+    &:before,
+    &:after {
       position: absolute;
       bottom: 0.9em;
       display: block;
       opacity: 0.3;
     }
   }
+
   .sorting_asc_disabled {
-    &:before, &:after {
+
+    &:before,
+    &:after {
       position: absolute;
       bottom: 0.9em;
       display: block;
       opacity: 0.3;
     }
   }
+
   .sorting_desc_disabled {
-    &:before, &:after {
+
+    &:before,
+    &:after {
       position: absolute;
       bottom: 0.9em;
       display: block;
       opacity: 0.3;
     }
   }
-  .sorting:before, .sorting_asc:before, .sorting_desc:before, .sorting_asc_disabled:before, .sorting_desc_disabled:before {
+
+  .sorting:before,
+  .sorting_asc:before,
+  .sorting_desc:before,
+  .sorting_asc_disabled:before,
+  .sorting_desc_disabled:before {
     right: 1em;
     content: "\f0de";
     font-family: 'Font Awesome\ 5 Free';
     font-weight: 900;
     font-size: 1rem;
   }
-  .sorting:after, .sorting_asc:after, .sorting_desc:after, .sorting_asc_disabled:after, .sorting_desc_disabled:after {
+
+  .sorting:after,
+  .sorting_asc:after,
+  .sorting_desc:after,
+  .sorting_asc_disabled:after,
+  .sorting_desc_disabled:after {
     right: 0.5em;
     content: "\f0dd";
     font-family: 'Font Awesome\ 5 Free';
@@ -185,10 +247,14 @@ table.dataTable thead {
     right: 16px;
     font-size: 1rem;
   }
-  .sorting_asc:before, .sorting_desc:after {
+
+  .sorting_asc:before,
+  .sorting_desc:after {
     opacity: 1;
   }
-  .sorting_asc_disabled:before, .sorting_desc_disabled:after {
+
+  .sorting_asc_disabled:before,
+  .sorting_desc_disabled:after {
     opacity: 0;
   }
 }

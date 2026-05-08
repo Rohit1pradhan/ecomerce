@@ -1,7 +1,7 @@
 /*
  * MDBootstrap integration with Datatables
- * Learn more: https://mdbootstrap.com/docs/jquery/tables/datatables/
- * About MDBootstrap: https://mdbootstrap.com/
+ * Learn more: https://DjEcommerce/docs/jquery/tables/datatables/
+ * About MDBootstrap: https://DjEcommerce/
  *
  * This combined file was created by the DataTables downloader builder:
  *   https://datatables.net/download

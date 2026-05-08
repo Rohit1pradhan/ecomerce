@@ -1,7 +1,7 @@
 /*
  * MDBootstrap integration with Datatables
- * Learn more: https://mdbootstrap.com/docs/jquery/tables/datatables/
- * About MDBootstrap: https://mdbootstrap.com/
+ * Learn more: https://DjEcommerce/docs/jquery/tables/datatables/
+ * About MDBootstrap: https://DjEcommerce/
  *
  * This combined file was created taking that code from this webstie:
 
@@ -17,104 +17,162 @@
  */
 
 
- table.dataTable {
-  tbody > tr {
-    &.selected, > .selected {
+table.dataTable {
+  tbody>tr {
+
+    &.selected,
+    >.selected {
       background-color: #B0BED9;
     }
   }
-  &.stripe tbody > tr.odd {
-    &.selected, > .selected {
+
+  &.stripe tbody>tr.odd {
+
+    &.selected,
+    >.selected {
       background-color: #acbad4;
     }
   }
-  &.display tbody > tr.odd {
-    &.selected, > .selected {
+
+  &.display tbody>tr.odd {
+
+    &.selected,
+    >.selected {
       background-color: #acbad4;
     }
   }
-  &.hover tbody > tr {
-    &.selected:hover, > .selected:hover {
+
+  &.hover tbody>tr {
+
+    &.selected:hover,
+    >.selected:hover {
       background-color: #aab7d1;
     }
   }
-  &.display tbody > tr {
-    &.selected:hover, > .selected:hover {
+
+  &.display tbody>tr {
+
+    &.selected:hover,
+    >.selected:hover {
       background-color: #aab7d1;
     }
   }
-  &.order-column tbody > tr {
-    &.selected > {
-      .sorting_1, .sorting_2, .sorting_3 {
+
+  &.order-column tbody>tr {
+    &.selected> {
+
+      .sorting_1,
+      .sorting_2,
+      .sorting_3 {
         background-color: #acbad5;
       }
     }
-    > .selected {
+
+    >.selected {
       background-color: #acbad5;
     }
   }
-  &.display tbody > tr {
-    &.selected > {
-      .sorting_1, .sorting_2, .sorting_3 {
+
+  &.display tbody>tr {
+    &.selected> {
+
+      .sorting_1,
+      .sorting_2,
+      .sorting_3 {
         background-color: #acbad5;
       }
     }
-    > .selected {
+
+    >.selected {
       background-color: #acbad5;
     }
-    &.odd.selected > .sorting_1 {
+
+    &.odd.selected>.sorting_1 {
       background-color: #a6b4cd;
     }
   }
-  &.order-column.stripe tbody > tr.odd.selected > .sorting_1 {
+
+  &.order-column.stripe tbody>tr.odd.selected>.sorting_1 {
     background-color: #a6b4cd;
   }
-  &.display tbody > tr.odd.selected > .sorting_2, &.order-column.stripe tbody > tr.odd.selected > .sorting_2 {
+
+  &.display tbody>tr.odd.selected>.sorting_2,
+  &.order-column.stripe tbody>tr.odd.selected>.sorting_2 {
     background-color: #a8b5cf;
   }
-  &.display tbody > tr.odd.selected > .sorting_3, &.order-column.stripe tbody > tr.odd.selected > .sorting_3 {
+
+  &.display tbody>tr.odd.selected>.sorting_3,
+  &.order-column.stripe tbody>tr.odd.selected>.sorting_3 {
     background-color: #a9b7d1;
   }
-  &.display tbody > tr.even.selected > .sorting_1, &.order-column.stripe tbody > tr.even.selected > .sorting_1 {
+
+  &.display tbody>tr.even.selected>.sorting_1,
+  &.order-column.stripe tbody>tr.even.selected>.sorting_1 {
     background-color: #acbad5;
   }
-  &.display tbody > tr.even.selected > .sorting_2, &.order-column.stripe tbody > tr.even.selected > .sorting_2 {
+
+  &.display tbody>tr.even.selected>.sorting_2,
+  &.order-column.stripe tbody>tr.even.selected>.sorting_2 {
     background-color: #aebcd6;
   }
-  &.display tbody > tr.even.selected > .sorting_3, &.order-column.stripe tbody > tr.even.selected > .sorting_3 {
+
+  &.display tbody>tr.even.selected>.sorting_3,
+  &.order-column.stripe tbody>tr.even.selected>.sorting_3 {
     background-color: #afbdd8;
   }
-  &.display tbody > tr.odd > .selected, &.order-column.stripe tbody > tr.odd > .selected {
+
+  &.display tbody>tr.odd>.selected,
+  &.order-column.stripe tbody>tr.odd>.selected {
     background-color: #a6b4cd;
   }
-  &.display tbody > tr.even > .selected, &.order-column.stripe tbody > tr.even > .selected {
+
+  &.display tbody>tr.even>.selected,
+  &.order-column.stripe tbody>tr.even>.selected {
     background-color: #acbad5;
   }
-  &.display tbody > tr.selected:hover > .sorting_1, &.order-column.hover tbody > tr.selected:hover > .sorting_1 {
+
+  &.display tbody>tr.selected:hover>.sorting_1,
+  &.order-column.hover tbody>tr.selected:hover>.sorting_1 {
     background-color: #a2aec7;
   }
-  &.display tbody > tr.selected:hover > .sorting_2, &.order-column.hover tbody > tr.selected:hover > .sorting_2 {
+
+  &.display tbody>tr.selected:hover>.sorting_2,
+  &.order-column.hover tbody>tr.selected:hover>.sorting_2 {
     background-color: #a3b0c9;
   }
-  &.display tbody > tr.selected:hover > .sorting_3, &.order-column.hover tbody > tr.selected:hover > .sorting_3 {
+
+  &.display tbody>tr.selected:hover>.sorting_3,
+  &.order-column.hover tbody>tr.selected:hover>.sorting_3 {
     background-color: #a5b2cb;
   }
-  &.display tbody > tr {
-    &:hover > .selected, > .selected:hover {
+
+  &.display tbody>tr {
+
+    &:hover>.selected,
+    >.selected:hover {
       background-color: #a2aec7;
     }
   }
-  &.order-column.hover tbody > tr {
-    &:hover > .selected, > .selected:hover {
+
+  &.order-column.hover tbody>tr {
+
+    &:hover>.selected,
+    >.selected:hover {
       background-color: #a2aec7;
     }
   }
+
   tbody {
-    td.select-checkbox, th.select-checkbox {
+
+    td.select-checkbox,
+    th.select-checkbox {
       position: relative;
     }
+
     td.select-checkbox {
-      &:before, &:after {
+
+      &:before,
+      &:after {
         display: block;
         position: absolute;
         top: 1.2em;
@@ -124,8 +182,11 @@
         box-sizing: border-box;
       }
     }
+
     th.select-checkbox {
-      &:before, &:after {
+
+      &:before,
+      &:after {
         display: block;
         position: absolute;
         top: 1.2em;
@@ -135,7 +196,9 @@
         box-sizing: border-box;
       }
     }
-    td.select-checkbox:before, th.select-checkbox:before {
+
+    td.select-checkbox:before,
+    th.select-checkbox:before {
       content: ' ';
       margin-top: 4px;
       margin-left: -6px;
@@ -143,8 +206,11 @@
       border-radius: 3px;
     }
   }
+
   tr.selected {
-    td.select-checkbox:after, th.select-checkbox:after {
+
+    td.select-checkbox:after,
+    th.select-checkbox:after {
       content: '\2714';
       margin-top: 0px;
       margin-left: -4px;
@@ -155,14 +221,18 @@
 }
 
 div.dataTables_wrapper span {
-  &.select-info, &.select-item {
+
+  &.select-info,
+  &.select-item {
     margin-left: 0.5em;
   }
 }
 
 @media screen and (max-width: 640px) {
   div.dataTables_wrapper span {
-    &.select-info, &.select-item {
+
+    &.select-info,
+    &.select-item {
       margin-left: 0;
       display: block;
     }
